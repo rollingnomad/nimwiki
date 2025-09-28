@@ -1,0 +1,16 @@
+---
+title: Half-Giant
+layout: default
+parent: Exotic
+nav_order: 12
+---
+
+### **Towering Strength**
+
+Towering beings whose strength is as immovable as the mountains they call home. Their sheer size and resilience make them fearsome opponents, capable of surviving even devastating blows.
+
+**Size:** Large
+
+### Trait: Strength of Stone
+
+Force an enemy to reroll a crit against you, 1/encounter. +2 Might. You know Dwarvish if your INT is not negative.

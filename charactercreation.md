@@ -14,7 +14,7 @@ Your hero is how you will make your mark on the world. Here’s how you can make
 This will have the largest impact on the other character choices you make and how you interact with the world (see the Heroes book for more details):
 
 - **BERSERKER.** An unstoppable force of wrath and ruin.
-- **THE CHEAT**. Sneaky, backstabbing, dirty-fighting rogue.
+- **THE CHEAT.** Sneaky, backstabbing, dirty-fighting rogue.
 - **COMMANDER.** A battlefield tactician, leader, and weapon master.
 - **HUNTER.** Resourceful survivalist, bow master, and skilled tracker.
 - **MAGE.** Wield and shape the elements of fire, ice, and lightning.
@@ -70,7 +70,7 @@ All heroes speak Common by default. Each point of INT grants you an additional l
 - **Elvish.** Elves, Fey, and Sylvan.
 - **Goblin.** Goblins and Orcs.
 - **Infernal.** Various Fiends and cultists.
-- **Thieves’ **Cant. Scoundrels and rogues.
+- **Thieves’ Cant.** Scoundrels and rogues.
 - **Celestial.** Celestials and priests.
 - **Draconic.** Dragons, Dragonborn, and Kobolds.
 - **Primordial.** Elementals and Ancient Beings.

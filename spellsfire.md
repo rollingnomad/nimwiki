@@ -9,9 +9,9 @@ nav_order: 1
 
 ---
 
-## Flame Dart
+## Flame Dart:
 
-> (Cantrip, 1 Action, Single Target)
+**(Cantrip, 1 Action, Single Target)**
 
 - **Range:** 8.
 - **Damage:** 1d10.
@@ -19,6 +19,18 @@ nav_order: 1
 - **High Levels:** +5 damage every 5 levels.
 
 > **Smoldering.** This condition does nothing on its own, though some spells and abilities have additional effects against Smoldering creatures.
+
+```yaml
+-----------
+Flame Dart:
+Cantrip | 1 Action | Single Target
+Range: 8
+Damage: 1d10
+On Crit: Smoldering
+High Levels: +5 damage every 5 levels.
+Smoldering: This condition does nothing on its own, though some spells and abilities have additional effects against Smoldering creatures.
+-----------
+```
 
 ---
 
@@ -101,3 +113,10 @@ Transform into a Huge dragon. Gain 3 actions, a fly speed of 12, LVL Armor, 10×
 - **Tooth & Claw.** Action: (Reach 2) 1d20+LVL damage (ignoring armor). Inflicts Smoldering.
 - **Immolating Breath.** 2 Actions: (Reach: Cone 8). DC 20 DEX save, KEY d20 damage, half on save. Smoldering targets fail.
 - You can maintain this form for as long as the temp HP granted by this spell remain (max. 10 minutes). When it ends, you drop to 0 HP.
+
+````
+
+```
+
+```
+````
