@@ -1,11 +1,13 @@
 ---
 title: Conditions
 layout: default
-nav_order: 3
+nav_order: 5
 has_toc: false
 ---
 
-# Conditions
+# **_Conditions_**
+
+---
 
 Some attacks, traps, spells, or other effects can also inflict conditions—usually negative effects other than damage. Some conditions are temporary, lasting as little as a single round; others may last until cured in some way, and some can be ended by using an action to make an appropriate save.
 

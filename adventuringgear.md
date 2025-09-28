@@ -2,7 +2,7 @@
 title: Adventuring Gear
 layout: default
 parent: Equipment
-nav_order: 1
+nav_order: 3
 ---
 
 # Adventuring Gear

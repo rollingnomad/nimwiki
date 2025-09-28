@@ -21,7 +21,7 @@ nav_order: 1
 > **Smoldering.** This condition does nothing on its own, though some spells and abilities have additional effects against Smoldering creatures.
 
 ```yaml
------------
+
 Flame Dart:
 Cantrip | 1 Action | Single Target
 Range: 8
@@ -29,7 +29,7 @@ Damage: 1d10
 On Crit: Smoldering
 High Levels: +5 damage every 5 levels.
 Smoldering: This condition does nothing on its own, though some spells and abilities have additional effects against Smoldering creatures.
------------
+
 ```
 
 ---

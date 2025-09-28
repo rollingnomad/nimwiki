@@ -1,10 +1,12 @@
 ---
 title: Spells
 layout: default
-nav_order: 5
+nav_order: 6
 ---
 
-# Spells
+# **_Spells_**
+
+---
 
 There are 6 main schools of magic. Each school has its own basic spells called cantrips and 9 tiers of progressively more powerful spells that can be unlocked as heroes level up. Heroes can cast any spell from the schools that they know within the tiers they have unlocked.
 
