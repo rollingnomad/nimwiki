@@ -9,57 +9,49 @@ nav_order: 6
 
 ---
 
+## **_Cantrips_**
+
 ## Entice
 
-> (Cantrip, 1 Action, Single Target)
+_(Cantrip, 1 Action, Single Target)_
 
 - **Range:** 8.
 - **Damage:** 1d4 (ignoring armor).
 - **On hit:** target moves 2 spaces closer to you.
 - **High Levels:** Increment the die size 1 step every 5 levels (d6 » d8 » d10 » d12).
 
----
-
 ## Withering Touch
 
-> (Cantrip, 1 Action, Single Target)
+_(Cantrip, 1 Action, Single Target)_
 
 - **Reach:** 1.
 - **Damage:** 1d12.
 - **On hit:** Target is considered undead for 1 round.
 - **High Levels:** +6 damage every 5 levels.
 
----
+## Shadow Blast
 
-## Gravecraft
+_(Cantrip, 1 Action, Single Target, Shadowmancer Only)_
 
-> (Cantrip, Single Target)
+- **Range:** 8.
+- **Damage:** 1d12+KEY. 1/round.
+- **High Levels:** +1d12 every 5 levels.
 
-- **Gravemark.** Action: Soil a surface with blood, filth, or other disgusting things.
-- **OR:Gravework.** Casting time 1 minute: Shape/ move a body-sized plot of earth.
+## Summon Shadow
 
----
+_(Cantrip, 1 Action, Shadowmancer Only)_
 
-## False Face
-
-> (Cantrip, Casting Time: 1 min)
-
-- Change your appearance to look like someone else for 10 minutes. Requires a piece of them.
-
----
-
-## Thought Leech
-
-> (Cantrip, 1 Action)
-
-- **Reach:** 6.
-- Read the surface thoughts of a creature within Reach. Creatures can sense you doing this and may not like it.
+- Summon a shadow minion within Reach 1 (you can summon a max of INT or LVL minions this way, whichever is lower). Your shadow minions follow the normal minion rules: they have 1 HP, no damage bonus, and do not crit. They abandon you immediately outside of combat.
+- **Action:** (1/turn) you may command ALL of your minions to move up to 6 then attack (Reach 1, d12 each).
+- **High Levels:** +1 Reach every 5 levels.
 
 ---
+
+## **_Tier 1_**
 
 ## Shadow Trap
 
-> (Tier 1, 2 Actions, Single Target)
+_(Tier 1, 2 Actions, Single Target)_
 
 - **Concentration:** Up to 1 minute.
 - The next creature to move adjacent to you suffers 3d12 damage; if Small or Tiny, it is also Restrained by shadowy tendrils for as long as you maintain concentration or until they escape.
@@ -67,9 +59,11 @@ nav_order: 6
 
 ---
 
+## **_Tier 2_**
+
 ## Dread Visage
 
-> (Tier 2, 1 Action, Self)
+_(Tier 2, 1 Action, Self)_
 
 - **Reaction:** When attacked, Defend for free. Melee attackers are Frightened of you and suffer 1d12 damage if they attack you this round.
 - Costs 2 mana less while dying.
@@ -77,9 +71,11 @@ nav_order: 6
 
 ---
 
+## **_Tier 3_**
+
 ## Vampiric Greed
 
-> (Tier 3, 2 Actions, AoE)
+_(Tier 3, 2 Actions, AoE)_
 
 - Gain 1 Wound. 4d12 to all adjacent creatures, and heal HP equal to the damage done. Any surviving creatures make a STR save.
 - Gain 1 additional Wound for each creature that saves.
@@ -87,34 +83,22 @@ nav_order: 6
 
 ---
 
-## Memory Veil
-
-> (Tier 3 Necrotic spell, Concentration: as long as the caster remains conscious)
-
-- Conceal or change all memories of an event for up to 12 creatures within 2 spaces on a failed WIL save for as long as this spell lasts.
-
----
+## **_Tier 4_**
 
 ## Greater Shadow
 
-> (Tier 4, 2 Actions)
+_(Tier 4, 2 Actions)_
 
 - Summon a 5d12 Greater Shadow minion (max 1) adjacent to you. When it dies, it explodes into 5 shadow minions (see Summon Shadow). Place them anywhere within 8 spaces.
 - **Upcast:** +1d12 damage, +1 shadow minion on explosion.
 
 ---
 
-## Speak With Dead
-
-> (Tier 4 Necrotic spell)
-
-- Temporarily animate a corpse, allowing it to answer up to 3 questions before returning to rest. The corpse must answer, but it isn’t required to be truthful if it dislikes the questioner or the questions.
-
----
+## **_Tier 5_**
 
 ## Gangrenous Burst
 
-> (Tier 5, 2 Actions, AoE)
+_(Tier 5, 2 Actions, AoE)_
 
 - **Reach:** Up to 8.
 - Other damaged creatures must make a STR save or take 3d20 damage (ignoring armor), half on save. The save is rolled with disadvantage while Bloodied.
@@ -122,9 +106,11 @@ nav_order: 6
 
 ---
 
+## **_Tier 6_**
+
 ## Unspeakable Word
 
-> (Tier 6, 2 Actions, Special)
+_(Tier 6, 2 Actions, Special)_
 
 - **Reach:** 8.
 - **Damage:** d66 (with advantage, ignoring armor, does not miss or crit) on a failed INT save. Target rolls with disadvantage if Bloodied or Frightened. On a success, you both take half of this damage instead.
@@ -134,9 +120,11 @@ nav_order: 6
 
 ---
 
+## **_Tier 7_**
+
 ## Creeping Death
 
-> (Tier 7, 3 Actions, AoE)
+_(Tier 7, 3 Actions, AoE)_
 
 - **Reach:** 8.
 - **Damage:** 4d20.
@@ -145,20 +133,22 @@ nav_order: 6
 
 ---
 
-## Shadow Blast
+## **_Utility_**
 
-> (Cantrip, 1 Action, Single Target, Shadowmancer Only)
+## Gravecraft
 
-- **Range:** 8.
-- **Damage:** 1d12+KEY. 1/round.
-- **High Levels:** +1d12 every 5 levels.
+_(Cantrip, Single Target)_
 
----
+- Gravemark. **Action:** Soil a surface with blood, filth, or other disgusting things. **OR:** Gravework. **Casting time 1 minute:** Shape/ move a body-sized plot of earth.
 
-## Summon Shadow
+## False Face
 
-> (Cantrip, 1 Action, Shadowmancer Only)
+_(Cantrip, Casting Time: 1 min)_
 
-- Summon a shadow minion within Reach 1 (you can summon a max of INT or LVL minions this way, whichever is lower). Your shadow minions follow the normal minion rules: they have 1 HP, no damage bonus, and do not crit. They abandon you immediately outside of combat.
-- **Action:** (1/turn) you may command ALL of your minions to move up to 6 then attack (Reach 1, d12 each).
-- **High Levels:** +1 Reach every 5 levels.
+- Change your appearance to look like someone else for 10 minutes. Requires a piece of them.
+
+## Thought Leech
+
+_(Cantrip, 1 Action)_
+
+- **Reach:** 6. Read the surface thoughts of a creature within **Reach**. Creatures can sense you doing this and may not like it.

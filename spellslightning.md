@@ -5,24 +5,24 @@ parent: Spells
 nav_order: 3
 ---
 
-# Lightning Spells
+# **_Lightning Spells_**
 
 ---
 
+## **_Cantrips_**
+
 ## Zap
 
-> (Cantrip, 1 Action, Single Target)
+_(Cantrip, 1 Action, Single Target)_
 
 - **Range:** 12.
 - **Damage:** 2d8.
 - **On miss:** the lightning fails to find ground, and strikes you instead.
 - **High Levels:** +6 damage every 5 levels.
 
----
-
 ## Overload
 
-> (Cantrip, 1 Action, AoE)
+_(Cantrip, 1 Action, AoE)_
 
 - Castable only if you are Charged, ending the condition.
 - **Reach:** 2.
@@ -33,9 +33,11 @@ nav_order: 3
 
 ---
 
+## **_Tier 1_**
+
 ## Arc Lightning
 
-> (Tier 1, 2 Actions, Single Target)
+_(Tier 1, 2 Actions, Single Target)_
 
 - **Range:** 12.
 - **Damage:** 3d8.
@@ -47,9 +49,11 @@ nav_order: 3
 
 ---
 
+## **_Tier 2_**
+
 ## Alacrity
 
-> (Tier 2, 1 Action, Self)
+_(Tier 2, 1 Action, Self)_
 
 - **Range:** 4.
 - **Reaction:** When attacked. Defend for free. After damage is dealt, you gain the Charged condition then teleport anywhere within Range.
@@ -57,9 +61,11 @@ nav_order: 3
 
 ---
 
+## **_Tier 3_**
+
 ## Stormlash
 
-> (Tier 3, 2 Actions, AoE)
+_(Tier 3, 2 Actions, AoE)_
 
 - **Line:** 12.
 - **Damage:** 3d8+4 (ignoring metal armor).
@@ -69,9 +75,11 @@ nav_order: 3
 
 ---
 
+## **_Tier 4_**
+
 ## Electrickery
 
-> (Tier 4, 3 Actions, 2 Targets)
+_(Tier 4, 3 Actions, 2 Targets)_
 
 - **Range:** 8.
 - **Reaction:** When an ally is attacked. Choose another creature within Range to swap places with your ally on a failed WIL save (they become the new target).
@@ -80,9 +88,11 @@ nav_order: 3
 
 ---
 
+## **_Tier 5_**
+
 ## Electrocharge
 
-> (Tier 5, 2 Actions, Single Target)
+_(Tier 5, 2 Actions, Single Target)_
 
 - **Concentration:** Up to 1 minute.
 - A creature you touch gains the Charged condition, +1 max action, +5 armor, 2x speed, and advantage on DEX saves.
@@ -90,9 +100,11 @@ nav_order: 3
 
 ---
 
+## **_Tier 6_**
+
 ## Ride the Lightning
 
-> (Tier 6, 3 Actions, AoE)
+_(Tier 6, 3 Actions, AoE)_
 
 - Teleport up to 12 spaces away to a spot you can see (if a willing creature is there, swap places with them).
 - Adjacent creatures take d88 damage.
@@ -103,9 +115,11 @@ nav_order: 3
 
 ---
 
+## **_Tier 9_**
+
 ## Seething Storm
 
-> (Tier 9, 3 Actions, AoE)
+_(Tier 9, 3 Actions, AoE)_
 
 - **Concentration:** Up to 1 minute.
 - **Reach:** 4.
@@ -113,3 +127,25 @@ nav_order: 3
 - At the end of each of your turns, strike up to 4 creatures within Reach with a bolt of lightning for d88 damage (a creature can only be struck 1/round).
 - +2 Reach and number of bolts each round. Costs 3 actions each round to maintain.
 - Once you cast this spell, you must Safe Rest for 1 week before you can use it again.
+
+---
+
+## **_Utility_**
+
+## Spark Buddy
+
+_(Cantrip, Casting Time: 1 min)_
+
+- Conjure a Tiny (squirrel-sized) electrical helper for up to 1 hour. It can fetch Tiny objects (~1 lb./500 g max), open unlocked doors, illuminate a small area, or deliver a harmless shock. If it takes damage or moves further than 6 spaces away from you, it dissipates into sparks.
+
+## Spark Step
+
+_(Cantrip, 1 Action, Self)_
+
+- **Range:** 4. Teleport to a metal object.
+
+## Tempest’s Command
+
+_(Cantrip, 1 Action)_
+
+- Dispel a minor magical effect, or temporarily suppress a stronger one (the more powerful an enchantment, the shorter the duration). **OR:** Voice of Thunder. Your eyes glow and your voice is amplified to a booming, thunder-like volume for 1 min.

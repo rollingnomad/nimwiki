@@ -7,15 +7,6 @@ nav_order: 1
 
 # Invoker of Control
 
-## Control Table
-
-**Magic is Dangerous.** You can stitch its fraying edges together to your own benefit... for a time.
-
-| I Insist. | Cast a cantrip for free, ignoring all disadvantage; it cannot miss. |
-| Elemental Affliction. | A creature of your choice within 12 spaces gains the Charged, Smoldering, or Slowed condition.|
-| No. | Choose a creature; it cannot harm a creature of your choice during its next turn. |
-| Lose Control. | Do ALL of the above, but the GM chooses each time. |
-
 ### **_Level 3_**
 
 - **Force of Will.** (1/round) On your turn, you may Demand Control: Choose 1 option from the Control Table which you haven't chosen yet; resets when you roll Initiative, or when you have chosen all options once.
@@ -35,3 +26,12 @@ nav_order: 1
 - **Supreme Control.** Whenever you Demand Control, you may choose to trigger the selected option twice. You may Demand Control as a Reaction.
 
 ---
+
+## Control Table
+
+**Magic is Dangerous.** You can stitch its fraying edges together to your own benefit... for a time.
+
+| I Insist. | Cast a cantrip for free, ignoring all disadvantage; it cannot miss. |
+| Elemental Affliction. | A creature of your choice within 12 spaces gains the Charged, Smoldering, or Slowed condition.|
+| No. | Choose a creature; it cannot harm a creature of your choice during its next turn. |
+| Lose Control. | Do ALL of the above, but the GM chooses each time. |

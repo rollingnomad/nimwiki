@@ -5,13 +5,15 @@ parent: Spells
 nav_order: 2
 ---
 
-# Ice Spells
+# **_Ice Spells_**
 
 ---
 
+## **_Cantrips_**
+
 ## Ice Lance
 
-> (Cantrip, 1 Action, Single Target)
+_(Cantrip, 1 Action, Single Target)_
 
 - **Range:** 12.
 - **Damage:** 1d6 cold or piercing damage.
@@ -22,7 +24,7 @@ nav_order: 2
 
 ## Snowblind
 
-> (Cantrip, 1 Action, Single Target)
+_(Cantrip, 1 Action, Single Target)_
 
 - **Reach:** 1.
 - **Damage:** 1d6.
@@ -31,34 +33,11 @@ nav_order: 2
 
 ---
 
-## Ice Disk
-
-> (Cantrip, Casting Time: 1 min)
-
-- Conjure a disk of ice that floats just above the ground and follows you. It can carry up to 250 lbs./115 kg of weight for 1 hour or until you cast this spell again.
-
----
-
-## Chillcraft
-
-> (Cantrip, 1 Action)
-
-- Chill. Harmlessly freeze, thaw, or move a bath-sized amount of water near you.
-- **OR:** Craft. Conjure a sheet of opaque, mirror-like, or transparent ice the size of a window or small door.
-
----
-
-## Wintry Scrying
-
-> (Cantrip, Casting Time: 10 min)
-
-- Turn a small patch of water into a reflective icy mirror. Looking though it grants you vision of any desired location near this same body of water for 10 minutes.
-
----
+## **_Tier 1_**
 
 ## Frost Shield
 
-> (Tier 1, 1 Action, Self)
+_(Tier 1, 1 Action, Self)_
 
 - **Reaction:** When attacked, Gain 2×KEY temp HP and Defend for free.
 - The ice melts and these temp HP are lost at the start of your next turn.
@@ -66,9 +45,11 @@ nav_order: 2
 
 ---
 
+## **_Tier 2_**
+
 ## Shatter
 
-> (Tier 2, 2 Actions, Single Target)
+_(Tier 2, 2 Actions, Single Target)_
 
 - **Range:** 12.
 - **Damage:** 3d6.
@@ -80,9 +61,11 @@ nav_order: 2
 
 ---
 
+## **_Tier 3_**
+
 ## Cryosleep
 
-> (Tier 3, 2 Actions, AoE)
+_(Tier 3, 2 Actions, AoE)_
 
 - **Reach:** 12.
 - Creatures in a 2×2 area within Reach are Dazed.
@@ -91,9 +74,11 @@ nav_order: 2
 
 ---
 
+## **_Tier 4_**
+
 ## Rimeblades
 
-> (Tier 4, 3 Actions, AoE)
+_(Tier 4, 3 Actions, AoE)_
 
 - **Concentration:** Up to 1 minute.
 - **Reach:** 12.
@@ -103,9 +88,11 @@ nav_order: 2
 
 ---
 
+## **_Tier 5_**
+
 ## Arctic Blast
 
-> (Tier 5, 2 Actions, AoE)
+_(Tier 5, 2 Actions, AoE)_
 
 - **Reach:** Cone 4.
 - **Damage:** 4d6+10 damage.
@@ -115,9 +102,11 @@ nav_order: 2
 
 ---
 
+## **_Tier 8_**
+
 ## Glacier Strike
 
-> (Tier 8, 3 Actions, AoE)
+_(Tier 8, 3 Actions, AoE)_
 
 - **Range:** 12.
 - **Damage:** d66 bludgeoning to creatures in a 3×3 area.
@@ -129,23 +118,11 @@ nav_order: 2
 
 ---
 
-## Cryotomb
-
-> (Tier 8 Ice Spell, 4 Actions)
-
-- **Range:** 12.
-- A target must make a STR save or become incapacitated in an icy tomb and immune to harm.
-- This lasts as long as you remain alive, or until the ice melts or is otherwise destroyed.
-- The creature may repeat the save once every 10 days.
-- Huge or larger creatures have advantage on the save.
-- A Small or Tiny creatures, disadvantage.
-- **Upcast:** +5 spell save DC.
-
----
+## **_Tier 9_**
 
 ## Arctic Annihilation
 
-> (Tier 9, 3 Actions, AoE)
+_(Tier 9, 3 Actions, AoE)_
 
 - **Reach:** 12.
 - Choose any number of objects or willing creatures within Reach to encase in ice.
@@ -153,3 +130,25 @@ nav_order: 2
 - All other creatures and objects within Reach take d66 damage.
 - Any surviving creature who took this damage must make a STR save or be Incapacitated for 1 round.
 - Once you cast this spell, you must Safe Rest for 1 week before using it again.
+
+---
+
+## **_Utility_**
+
+## Ice Disk
+
+_(Cantrip, Casting Time: 1 min)_
+
+- Conjure a disk of ice that floats just above the ground and follows you. It can carry up to 250 lbs./115 kg of weight for 1 hour or until you cast this spell again.
+
+## Chillcraft
+
+_(Cantrip, 1 Action)_
+
+- Chill. Harmlessly freeze, thaw, or move a bath-sized amount of water near you. **OR:** Craft. Conjure a sheet of opaque, mirror-like, or transparent ice the size of a window or small door.
+
+## Wintry Scrying
+
+_(Cantrip, Casting Time: 10 min)_
+
+- Turn a small patch of water into a reflective icy mirror. Looking though it grants you vision of any desired location near this same body of water for 10 minutes.

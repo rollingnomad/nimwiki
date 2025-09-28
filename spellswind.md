@@ -5,34 +5,45 @@ parent: Spells
 nav_order: 4
 ---
 
-# Wind Spells
+# **_Wind Spells_**
 
 ---
 
+## **_Cantrips_**
+
 ## Razor Wind
 
-> (Cantrip, 1 Action, Single Target)
+_(Cantrip, 1 Action, Single Target)_
 
 - **Range:** 12.
 - **Damage:** 1d4 slashing (Vicious: roll 1 additional die whenever you roll crit damage).
 - Also damages up to 1 adjacent target.
 - **High Levels:** +2 damage every 5 levels.
 
----
-
 ## Breath of Life
 
-> (Cantrip, 1 Action, Single Target)
+_(Cantrip, 1 Action, Single Target)_
 
 - **Range:** 6.
 - Restore 1 HP to a Dying creature.
 - **High Levels:** +2 Range every 5 levels.
 
+## Vicious Mockery
+
+_(Cantrip, 1 Action, Single Target, Songweaver Only)_
+
+- **Range:** 12.
+- **Damage:** 1d4+INT psychic (ignoring armor).
+- **On hit:** the target is Taunted during their next turn.
+- **High Levels:** +2 damage every 5 levels.
+
 ---
+
+## **_Tier 1_**
 
 ## Blustery Gale
 
-> (Tier 1, 2 Actions, Single Target)
+_(Tier 1, 2 Actions, Single Target)_
 
 - **Range:** 12.
 - **Damage:** 3d4 bludgeoning, advantage against flying, Small, or Tiny targets.
@@ -42,18 +53,22 @@ nav_order: 4
 
 ---
 
+## **_Tier 2_**
+
 ## Barrier of Wind
 
-> (Tier 2, 1 Action, Self)
+_(Tier 2, 1 Action, Self)_
 
 - **Reaction:** When attacked at Range. Defend for free. Ranged attacks have disadvantage against you this round (including the triggering attack).
 - **Upcast:** +3 Armor.
 
 ---
 
+## **_Tier 3_**
+
 ## Fly
 
-> (Tier 3, 1 Action, Single Target+)
+_(Tier 3, 1 Action, Single Target+)_
 
 - **Concentration:** Up to 10 minutes.
 - Touch a creature, grant a flying speed of 12.
@@ -61,9 +76,11 @@ nav_order: 4
 
 ---
 
+## **_Tier 4_**
+
 ## Eye of the Storm
 
-> (Tier 4, 2 Actions, AoE)
+_(Tier 4, 2 Actions, AoE)_
 
 - **Reach:** 3.
 - **Damage:** 4d4+10 bludgeoning to enemies within Reach.
@@ -72,9 +89,11 @@ nav_order: 4
 
 ---
 
+## **_Tier 5_**
+
 ## Updraft
 
-> (Tier 5, 3 Actions, AoE)
+_(Tier 5, 3 Actions, AoE)_
 
 - **Reach:** 12.
 - Enemies within a 5×5 area must repeat a DEX save until they succeed. For each time they failed they suffer 1d6 falling damage and land prone.
@@ -82,9 +101,11 @@ nav_order: 4
 
 ---
 
+## **_Tier 6_**
+
 ## Thousand Cuts
 
-> (Tier 6, 3 Actions, AoE)
+_(Tier 6, 3 Actions, AoE)_
 
 - **Range:** 12.
 - **Damage:** d44 slashing damage (roll with advantage), also damages enemies within Reach 1 of your target.
@@ -94,9 +115,11 @@ nav_order: 4
 
 ---
 
+## **_Tier 7_**
+
 ## Boisterous Winds
 
-> (Tier 7, 2 Actions, Multi-target)
+_(Tier 7, 2 Actions, Multi-target)_
 
 - **Concentration:** Up to 1 minute.
 - You and up to 12 allies within Reach 12 gain: Ranged attacks have disadvantage against you, a flying speed of 12, and can move for free 1/round.
@@ -104,38 +127,22 @@ nav_order: 4
 
 ---
 
-## Vicious Mockery
-
-> (Cantrip, 1 Action, Single Target, Songweaver Only)
-
-- **Range:** 12.
-- **Damage:** 1d4+INT psychic (ignoring armor).
-- **On hit:** the target is Taunted during their next turn.
-- **High Levels:** +2 damage every 5 levels.
-
----
+## **_Utility_**
 
 ## Wind Whisper
 
-> (Cantrip, 1 Action, Single Target)
+_(Cantrip, 1 Action, Single Target)_
 
 - You whisper a message into the wind and it will be secretly carried to a specified target within 100 miles/160 km.
 
----
-
 ## Helpful Gust
 
-> (Cantrip, 1 Action, Single Target)
+_(Cantrip, 1 Action, Single Target)_
 
-- **Reach:** 6.
-- Gently move a Tiny unheld item within Reach in any direction.
-- **OR:** Generate an illusory scent.
-
----
+- **Reach:** 6. Gently move a Tiny unheld item within **Reach** in any direction. **OR:** Generate an illusory scent.
 
 ## Feather Fall
 
-> (Cantrip, 1 Action, Single Target)
+_(Cantrip, 1 Action, Single Target)_
 
-- **Reach:** 6.
-- **Reaction:** When a creature falls, cause them to gently float to the ground, unharmed.
+- **Reach:** 6. **Reaction:** When a creature falls, cause them to gently float to the ground, unharmed.
