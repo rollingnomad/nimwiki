@@ -52,7 +52,7 @@ face of death!
 
 - **Subclass** Choose a Berserker subclass.
 
-- **One with the Ancients.** (1/Safe Rest) When faced with a decision about which direction or course of action to take, you can call upon your ancestors to guide you toward the most dangerous or challenging path.
+- **Bloodlust.** Expend 1 or more Fury Dice on your turn, move DEX spaces per die spent for free.
 
 ### **_Level 4_**
 

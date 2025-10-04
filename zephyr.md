@@ -7,7 +7,7 @@ nav_order: 11
 
 # Zephyr
 
-**A Zephyr dedicates their life to the relentless pursuit of kinetic perfection.**
+## **A Zephyr dedicates their life to the relentless pursuit of kinetic perfection.**
 
 They hone their bodies into blurs of motion, training from a young age in remote wilds or mountain monasteries, wielding speed to unleash blows that echo through their foes and slip past attacks like a whispering wind. Speed is both their weapon and shield. Through ceaseless training, they harness their inner momentum to achieve feats of supernatural agility, executing every motion with flowing precision. The Zephyr is:
 
